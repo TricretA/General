@@ -5,6 +5,7 @@
 import os, shutil, subprocess, sys
 from pathlib import Path
 from build import build
+from mix import mix
 
 STUDIO = Path(__file__).resolve().parent
 REPO = STUDIO.parent
@@ -27,8 +28,13 @@ def main(name):
     modules.append(subprocess.run("npm root -g", shell=True, capture_output=True, text=True).stdout.strip())
     env = {**os.environ, "NODE_PATH": os.pathsep.join(modules)}
     raw, final = out / "raw.mp4", out / f"{name}.mp4"
-    run(shutil.which("node"), EDITOR / "engines/canvas/render_canvas.mjs", video / "film.html", raw, "--vo", video / "voice.mp3", env=env)
-    run("ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-c:v", "copy", "-af", "volume=-0.4dB", "-c:a", "aac", "-b:a", "192k", final)
+    render = [shutil.which("node"), EDITOR / "engines/canvas/render_canvas.mjs", video / "film.html", raw]
+    if (video / "sound.json").exists():
+        run(*render, "--no-audio", env=env)
+        mix(video, EDITOR, raw, final)
+    else:  # effects and music synthesized by the engine
+        run(*render, "--vo", video / "voice.mp3", env=env)
+        run("ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-c:v", "copy", "-af", "volume=-0.4dB", "-c:a", "aac", "-b:a", "192k", final)
     raw.unlink()
     run(sys.executable, "-I", EDITOR / "tools/video_eyes.py", "report", final, "--out", out / "qa")
     print(f"\nVideo: {final}\nFrames to review: {out / 'qa' / 'sheet.jpg'}")

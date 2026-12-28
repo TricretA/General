@@ -1,0 +1,5 @@
+vendor/
+.claude/skills/last30days/
+postiz/app/
+postiz/.env
+__pycache__/

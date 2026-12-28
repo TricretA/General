@@ -1,0 +1,20 @@
+{"music": {"file": "music/supoclip-beds/funny-ukulele.mp3", "gain": 0.55},
+ "cues": [
+  {"time": 0.02, "file": "sfx/cc0-kit/impact/fs745291.ogg", "gain": 0.7},
+  {"word": "Don't", "file": "sfx/cc0-kit/pop/fs-447910-plop.ogg", "gain": 0.7},
+  {"word": "Step", "nth": 1, "offset": -0.15, "file": "sfx/cc0-kit/whoosh/fs-683101-quick-woosh.ogg", "gain": 0.8},
+  {"word": "Open", "offset": 0.1, "file": "sfx/cc0-kit/typing/fs-416777-digital-typing-wav.ogg", "gain": 0.45},
+  {"word": "Step", "nth": 2, "offset": -0.15, "file": "sfx/cc0-kit/whoosh/fs-683101-quick-woosh.ogg", "gain": 0.8},
+  {"word": "Type", "file": "sfx/cc0-kit/typing/fs-416777-digital-typing-wav.ogg", "gain": 0.6},
+  {"word": "item", "file": "sfx/cc0-kit/typing/fs-416777-digital-typing-wav.ogg", "gain": 0.45},
+  {"word": "Step", "nth": 3, "offset": -0.15, "file": "sfx/cc0-kit/whoosh/fs-683101-quick-woosh.ogg", "gain": 0.8},
+  {"word": "download", "nth": 1, "file": "sfx/cc0-kit/click/fs788933.ogg", "gain": 1.0},
+  {"word": "Done", "file": "sfx/cc0-kit/ding/kenney-interface-confirmation-002.ogg", "gain": 0.9},
+  {"word": "Ready", "offset": -0.1, "file": "sfx/cc0-kit/pop/fs-824189-pop-in-sfx.ogg", "gain": 0.7},
+  {"word": "Price", "nth": 3, "offset": -0.2, "file": "sfx/cc0-kit/whoosh/fs810485.ogg", "gain": 0.8},
+  {"word": "Edit", "offset": 0.25, "file": "sfx/cc0-kit/typing/fs-416777-digital-typing-wav.ogg", "gain": 0.5},
+  {"word": "download", "nth": 2, "file": "sfx/cc0-kit/ding/kenney-interface-confirmation-002.ogg", "gain": 0.9},
+  {"word": "It's", "offset": -0.15, "file": "sfx/cc0-kit/whoosh/fs-683101-quick-woosh.ogg", "gain": 0.8},
+  {"word": "Comment", "file": "sfx/cc0-kit/impact/fs524817.ogg", "gain": 0.6},
+  {"word": "link", "file": "sfx/cc0-kit/ding/fs-571513-soft-notifications-bell-ding-d.ogg", "gain": 0.7}
+ ]}

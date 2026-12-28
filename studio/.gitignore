@@ -1,3 +1,8 @@
 out/
-film/film.html
+videos/*/film.html
+node_modules/
+.venv/
 __pycache__/
+vendor/
+queue/
+package-lock.json

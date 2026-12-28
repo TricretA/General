@@ -30,12 +30,13 @@ Claude plans, makes and checks each video. You approve. Postiz publishes. **Noth
 
 Test evidence: `TEST_RESULTS.md`.
 
-## Make a video
-    cd studio/film && EDITOR_REPO=/path/to/Claude-Video-Editor sh ../make.sh
-Needs Node with Playwright, FFmpeg, Python with `edge-tts`, numpy and Pillow. Output: `studio/out/`.
+## Run it on your computer
+Install Python 3.10+, Node 20+, git and FFmpeg, and sign git in to GitHub. Then, in this folder:
 
-## What still needs you
-1. A server for Postiz (the test used about 2.2 GB of memory) with an HTTPS address, for example a subdomain.
-2. Developer apps at TikTok and Meta; put their keys into Postiz. Until TikTok audits the app, its posts are private only.
-3. Connect the accounts in Postiz and give the Postiz API key to the environment as a secret (never in this repo).
-4. 30 to 60 seconds of screen or phone recording each week.
+    python setup.py
+    studio/.venv/bin/python studio/make.py claude-poster       # Windows: studio\\.venv\\Scripts\\python studio\\make.py claude-poster
+
+The video appears in `studio/out/`. Open the folder in Claude Code and it reads `CLAUDE.md`. Add the Tricreta connector (`https://mcp.tricreta.com/mcp`) so it can make real renders.
+`setup.py` puts the Claude-Video-Editor repo next to this one. Tested on Linux only.
+
+Posting: `postiz/README.md`. Comment replies: `COMMENT_TO_DM.md`.

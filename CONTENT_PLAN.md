@@ -1,16 +1,22 @@
-# Content plan: two weeks, 4 videos a week
+# Content plan
 
-Goal: waitlist signups at tricreta.com/waitlist. Past data: relatable repeat-work pain and "break it" challenges did best. Every video shows a real output, not only text.
+Goal: waitlist signups. Tricreta is **invite only**, so no video may say "go and try it now". The free tools at tricreta.com/tools need no account and can be offered today.
 
-| # | Hook | Shows | Needs from you |
+## The format: show the result, three steps, one word to comment
+1. First second: the finished result on screen and a hook about the viewer's chore.
+2. Three numbered steps with the exact words to type.
+3. One action: "Comment WORD".
+
+## Next videos
+| # | Hook | Use case | Comment word |
 |---|---|---|---|
-| 1 | Still redoing the whole poster because one price changed? | Fields changing on one design (made) | nothing |
-| 2 | One sheet, fifty posters | Bulk generation on screen | 45 s screen recording |
-| 3 | Try to break my design tool | Real editor, one odd request | 45 s screen recording |
-| 4 | Agents: how do you make listing graphics? | Listing templates | nothing |
-| 5 | Your course has 200 graduates. Who types the certificates? | Certificate from data | nothing |
-| 6 | I asked an AI agent to make my poster | MCP flow, sped up | 60 s screen recording |
-| 7 | Same design, every size | Resize to each channel | 30 s screen recording |
-| 8 | What should I automate next? | Answers to comments | the best comments |
+| 1 | Stop retyping your posters (made) | Flat poster to template | POSTER |
+| 2 | Turn one price list into a week of posts | Menu and offers | MENU |
+| 3 | 200 certificates without typing 200 names | Free certificate maker, usable today | NAMES |
+| 4 | One listing photo, a whole set of graphics | Estate agents | HOUSE |
+| 5 | Sunday's service poster in one sentence | Churches | SUNDAY |
+| 6 | Your match-day graphic before the whistle ends | Sports clubs | SCORE |
+| 7 | Ask Claude for the video, not the poster | Video template | VIDEO |
+| 8 | Send your ugliest poster, I'll rebuild it | Viewer submissions | ROAST |
 
-Rules: one call to action, no invented numbers or testimonials, hook in the first 2 seconds. After week 1, keep the two best angles and replace the two worst.
+Before making any of them: run the steps for real in Tricreta, use those renders, and never invent numbers, customers or testimonials.

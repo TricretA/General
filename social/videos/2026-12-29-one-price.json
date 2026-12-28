@@ -1,7 +1,0 @@
-{"scenes":[
- {"seconds":2.0,"head":"The price changed. Are you redoing the whole poster?","shop":"MAMA NJERI'S KITCHEN","offer":"Chicken Pilau","price":"KSh 350"},
- {"seconds":2.0,"head":"Now it's KSh 400.","shop":"MAMA NJERI'S KITCHEN","offer":"Chicken Pilau","price":"KSh 350","foot":"Open the file. Find the layer. Retype. Export. Again."},
- {"seconds":2.5,"head":"Change the data once.","shop":"MAMA NJERI'S KITCHEN","offer":"Chicken Pilau","price":"KSh 400","pop":true,"foot":"The design stays put."},
- {"seconds":2.0,"head":"Tomorrow it's a new dish.","shop":"MAMA NJERI'S KITCHEN","offer":"Beef Biryani","price":"KSh 450","pop":true,"foot":"Same design. New details."},
- {"seconds":3.0,"head":"Which price do you change most?","shop":"TRICRETA","offer":"Design once. Reuse it.","price":"Beta","foot":"Join the waitlist: tricreta.com/waitlist"}
-]}
